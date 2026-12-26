@@ -22,10 +22,13 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 .pg{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-weight:400;font-size:16px;line-height:1.95;color:#23201e;background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
 .pg *{box-sizing:border-box;min-width:0}
 .pg h1,.pg h2,.pg h3,.pg p,.pg ul,.pg ol,.pg dl,.pg dd{margin:0;padding:0}
-.pg h1,.pg h2,.pg h3{font-weight:400;font-feature-settings:"palt";letter-spacing:.07em;line-height:1.6;word-break:auto-phrase;text-wrap:balance}
-.pg p,.pg li,.pg dd{word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+.pg h1,.pg h2,.pg h3{font-weight:400;font-feature-settings:"palt";letter-spacing:.07em;line-height:1.6;word-break:keep-all;text-wrap:balance}
+.pg p,.pg li,.pg dd{word-break:keep-all;line-break:strict;text-wrap:pretty}
 .pg img{display:block;width:100%;height:100%;object-fit:cover}
-.pg h2{font-size:clamp(25px,3.1vw,42px)}
+.pg h2{font-size:clamp(20px,6.4vw,25px)}
+@media(min-width:860px){.pg h2{font-size:clamp(25px,3.1vw,42px)}}
+.pg .nb{display:inline-block;white-space:nowrap;font-weight:inherit}
+.pg{overflow-wrap:anywhere}
 .w{max-width:1200px;margin:0 auto;padding:0 clamp(24px,5vw,64px)}
 .sec{padding-block:clamp(88px,11vw,168px)}
 .mk{background:linear-gradient(#d8c9b6,#d8c9b6) 0 94%/100% .2em no-repeat;transition:background-size 1.1s cubic-bezier(.65,0,.15,1) .35s;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -44,7 +47,7 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 .hero .sh{position:absolute;inset:0;background:linear-gradient(#1a0c06b3 0,#1a0c0666 30%,#1a0c0600 40%,#1a0c0600 50%,#1a0c06 70%)}
 .hero .dk{position:absolute;inset:0;background:#0d0502;opacity:0;animation:lamp 3s ease-out both}
 .hero .tx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px 24px 30px}
-.hero h1{flex:1;font-size:clamp(33px,9.4vw,44px);line-height:1.5;margin-top:30px}
+.hero h1{flex:1;font-size:clamp(28px,9.4vw,44px);line-height:1.5;margin-top:30px}
 .ln{display:block;overflow:hidden}.ln>span{display:inline-block;animation:up 1.2s cubic-bezier(.16,.9,.2,1) both}
 .ln:nth-child(1)>span{animation-delay:.9s}.ln:nth-child(2)>span{animation-delay:1.08s}
 .hero .fd{animation:fd 1.4s ease 1.7s both}
@@ -92,7 +95,7 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 .me .cp{font-size:15px;font-weight:400;margin-top:8px}
 .me .bd{display:grid;gap:18px;margin-top:28px}
 .me .ov{margin-top:36px}
-.me .ov>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 0;font-size:15px;line-height:1.8}
+.me .ov>div{display:grid;grid-template-columns:clamp(76px,22vw,104px) minmax(0,1fr);gap:16px;padding:14px 0;font-size:15px;line-height:1.8}
 .me dt{font-weight:500}
 
 .fl ol{list-style:none;display:grid;gap:34px;margin-top:clamp(40px,5vw,64px)}
@@ -133,7 +136,7 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 .sv .gr{grid-template-columns:repeat(2,minmax(0,1fr))}
 .sv .it{padding:36px 0 56px}
 .sv h3{font-size:24px}
-.fit h2{font-size:clamp(25px,2.7vw,36px)}
+.pg .fit h2{font-size:clamp(25px,2.7vw,36px)}
 .fit .w{grid-template-columns:1fr 1.1fr;gap:clamp(48px,8vw,128px)}
 .wk li{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;padding:32px 0}
 .wk li:hover{padding-left:18px}
@@ -161,61 +164,61 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 <div class="dk"></div>
 <div class="tx">
 <div>
-<nav class="nav fd"><span style="font-size: 17px">24/7 design</span><ul><li><a href="#can">ご依頼いただけること</a></li><li><a href="#works">これまでのお仕事</a></li><li><a href="#me">プロフィール</a></li><li><a href="#talk">相談する</a></li></ul></nav>
+<nav class="nav fd"><span style="font-size: 17px">24/7 design</span><ul><li><a href="#can">ご依頼いただける<wbr>こと</a></li><li><a href="#works">これまでの<wbr>お仕事</a></li><li><a href="#me">プロフィール</a></li><li><a href="#talk">相談する</a></li></ul></nav>
 </div>
-<h1><span class="ln"><span>どう届けるかを、</span></span><span class="ln"><span>一緒に考えて、つくる。</span></span></h1>
+<h1><span class="ln"><span>どう<wbr>届けるかを、</span></span><span class="ln"><span><b class="nb">一緒に<wbr>考えて、</b><b class="nb">つくる。</b></span></span></h1>
 <div class="lo fd">
-<p>Instagramの運用、ブランディング、取材、動画、広報まで。広島を拠点に、お店や会社、地域の発信をお手伝いしています。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; margin-top: 22px"><a class="btn" href="https://lin.ee/7gasrkM">LINEで相談する<i></i></a><a class="go" href="https://www.instagram.com/ayaka___kurashi/" style="color: #ffffff">InstagramのDMで<i></i></a></div>
+<p>Instagramの<wbr>運用、<wbr>ブランディング、<wbr>取材、<wbr>動画、<wbr>広報まで。<wbr>広島を<wbr>拠点に、<wbr>お店や<wbr>会社、<wbr>地域の<wbr>発信を<wbr>お手伝いしています。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; margin-top: 22px"><a class="btn" href="https://lin.ee/7gasrkM">LINEで<wbr>相談する<i></i></a><a class="go" href="https://www.instagram.com/ayaka___kurashi/" style="color: #ffffff">Instagramの<wbr>DMで<i></i></a></div>
 </div>
 </div>
 </header>
 
 <section class="sec"><div class="w">
 <div class="lead">
-<h2 class="rv"><span class="mk">どの段階からでも</span>、<br>ご相談いただけます。</h2>
-<p class="rv" style="--d: .15s">立ち上げ前の土台づくりも、すでに運用しているアカウントの見直しもお手伝いします。今どの段階にいるかを伺って、そこから一緒に考えます。</p>
+<h2 class="rv"><span class="mk">どの<wbr>段階からでも</span>、<br>ご相談いただけます。</h2>
+<p class="rv" style="--d: .15s">立ち上げ前の<wbr>土台づくりも、<wbr>すでに<wbr>運用している<wbr>アカウントの<wbr>見直しも<wbr>お手伝いします。<wbr>今どの<wbr>段階に<wbr>いるかを<wbr>伺って、<wbr>そこから<wbr>一緒に<wbr>考えます。</p>
 </div>
 <ol class="st" data-w="1">
-<li style="--d: .5s"><h3>これから始める</h3><p>だれに、何を、どのように届けるか。<span style="white-space: nowrap">方向性を整理して、</span>発信の土台をつくります。</p></li>
-<li style="--d: 1s"><h3>もう続けている</h3><p>伸び悩んでいる、忙しくて手が回らない、担当者がひとりで抱えている。今の発信を拝見して、続けることと変えることを整理します。</p></li>
-<li style="--d: 1.5s"><h3>イベントや節目に</h3><p>イベント、オープン、リニューアル、新しい商品の発表。必要な時期だけのご依頼もお受けしています。</p></li>
+<li style="--d: .5s"><h3>これから<wbr>始める</h3><p>だれに、<wbr>何を、<wbr>どのように<wbr>届けるか。<span style="white-space: nowrap">方向性を<wbr>整理して、</span>発信の<wbr>土台を<wbr>つくります。</p></li>
+<li style="--d: 1s"><h3>もう<wbr>続けている</h3><p>伸び悩んでいる、<wbr>忙しくて<wbr>手が<wbr>回らない、<wbr>担当者が<wbr>ひとりで<wbr>抱えている。<wbr>今の<wbr>発信を<wbr>拝見して、<wbr>続ける<wbr>ことと<wbr>変える<wbr>ことを<wbr>整理します。</p></li>
+<li style="--d: 1.5s"><h3>イベントや<wbr>節目に</h3><p>イベント、<wbr>オープン、<wbr>リニューアル、<wbr>新しい<wbr>商品の<wbr>発表。<wbr>必要な<wbr>時期だけの<wbr>ご依頼も<wbr>お受けしています。</p></li>
 </ol>
 </div></section>
 
 <section class="sv sec" id="can"><div class="w">
-<div class="hd"><h2 class="rv">ご依頼いただけること</h2></div>
+<div class="hd"><h2 class="rv">ご依頼いただける<wbr>こと</h2></div>
 <div class="gr">
-<article class="it rl"><h3>ブランディングと立ち上げ</h3><p>コンセプトを決めるところから、アカウントの設計、見せ方のルールづくりまで担当します。</p><p class="tg">コンセプトの整理／アカウント設計／世界観づくり</p></article>
-<article class="it rl"><h3>Instagramの運用代行</h3><p>全体をお預かりすることも、一部だけ担当することもできます。</p><p class="tg">企画／台本／撮影／編集／投稿／数字の振り返り</p></article>
-<article class="it rl"><h3>動画の企画・台本・編集</h3><p>動画素材をご提供いただき、企画、台本、編集を担当します。必要なカットは事前にお伝えするので、離れた場所でも進められます。</p><p class="tg">リール動画／ルームツアー動画／インタビュー動画</p></article>
-<article class="it rl"><h3>取材・記事・チラシの制作</h3><p>お客さまやつくり手への取材から、記事、動画、チラシの制作までまとめて担当します。</p><p class="tg">インタビュー記事／コラム／チラシ／YouTube動画</p></article>
-<article class="it rl"><h3>PRとインフルエンサーの取りまとめ</h3><p>自分のアカウントと相性のいい場所や商品は、実際に体験して紹介します。ほかの発信者への依頼から投稿までの取りまとめも、ご相談ください。</p><p class="tg">体験・紹介投稿／発信者への依頼／進行の取りまとめ</p></article>
-<article class="it rl"><h3>講座と個別サポート</h3><p>自分たちで発信を続けたい会社やグループ、個人の方へ。考え方から実践まで一緒に進めます。</p><p class="tg">グループ講座／台本や編集の見直し</p></article>
+<article class="it rl"><h3>ブランディングと<wbr>立ち上げ</h3><p>コンセプトを<wbr>決める<wbr>ところから、<wbr>アカウントの<wbr>設計、<wbr>見せ方の<wbr>ルールづくりまで<wbr>担当します。</p><p class="tg">コンセプトの<wbr>整理⁠／<wbr>アカウント設計⁠／<wbr>世界観づくり</p></article>
+<article class="it rl"><h3>Instagramの<wbr>運用代行</h3><p>全体を<wbr>お預かりする<wbr>ことも、<wbr>一部だけ<wbr>担当する<wbr>ことも<wbr>できます。</p><p class="tg">企画⁠／<wbr>台本⁠／<wbr>撮影⁠／<wbr>編集⁠／<wbr>投稿⁠／<wbr>数字の<wbr>振り返り</p></article>
+<article class="it rl"><h3>動画の<wbr>企画・台本・<wbr>編集</h3><p>動画素材を<wbr>ご提供いただき、<wbr>企画、<wbr>台本、<wbr>編集を<wbr>担当します。<wbr>必要な<wbr>カットは<wbr>事前に<wbr>お伝えするので、<wbr>離れた<wbr>場所でも<wbr>進められます。</p><p class="tg">リール動画⁠／<wbr>ルームツアー動画⁠／<wbr>インタビュー動画</p></article>
+<article class="it rl"><h3>取材・記事・チラシの<wbr>制作</h3><p>お客さまや<wbr>つくり手への<wbr>取材から、<wbr>記事、<wbr>動画、<wbr>チラシの<wbr>制作まで<wbr>まとめて<wbr>担当します。</p><p class="tg">インタビュー記事⁠／<wbr>コラム⁠／<wbr>チラシ⁠／<wbr>YouTube動画</p></article>
+<article class="it rl"><h3><b class="nb">PRと<wbr>インフルエンサーの</b><b class="nb">取りまとめ</b></h3><p>自分の<wbr>アカウントと<wbr>相性の<wbr>いい<wbr>場所や<wbr>商品は、<wbr>実際に<wbr>体験して<wbr>紹介します。<wbr>ほかの<wbr>発信者への<wbr>依頼から<wbr>投稿までの<wbr>取りまとめも、<wbr>ご相談ください。</p><p class="tg">体験・紹介投稿⁠／<wbr>発信者への<wbr>依頼⁠／<wbr>進行の<wbr>取りまとめ</p></article>
+<article class="it rl"><h3>講座と<wbr>個別サポート</h3><p>自分たちで<wbr>発信を<wbr>続けたい<wbr>会社や<wbr>グループ、<wbr>個人の<wbr>方へ。<wbr>考え方から<wbr>実践まで<wbr>一緒に<wbr>進めます。</p><p class="tg">グループ講座⁠／<wbr>台本や<wbr>編集の<wbr>見直し</p></article>
 </div>
 </div></section>
 
 <section class="fit sec">
 <div class="bg" data-px="1"><img loading="lazy" src="img/plant.jpg" alt=""></div>
 <div class="w">
-<div><h2 class="rv">ご予算と状況に合わせて、<br>ご提案します。</h2><p class="rv" style="--d: .15s; margin-top: 22px">決まったプランはありません。まずお話を伺い、今の状況に合う進め方を組み立てます。</p></div>
+<div><h2 class="rv">ご予算と<wbr>状況に<wbr>合わせて、<br>ご提案します。</h2><p class="rv" style="--d: .15s; margin-top: 22px">決まった<wbr>プランは<wbr>ありません。<wbr>まず<wbr>お話を<wbr>伺い、<wbr>今の<wbr>状況に<wbr>合う<wbr>進め方を<wbr>組み立てます。</p></div>
 <dl>
-<div class="rl"><dt>ご予算</dt><dd>ご希望の範囲を先に伺い、優先順位を決めて進めます。</dd></div>
-<div class="rl"><dt>場所</dt><dd>広島を拠点に、場所によっては現地へ伺うこともできます。東京など離れた場所の方とは、オンラインで進めています。</dd></div>
-<div class="rl"><dt>任せる範囲</dt><dd>全部でも、台本や編集だけでも。いずれ社内で運用したい場合は、内製化に向けたサポートもしています。</dd></div>
+<div class="rl"><dt>ご予算</dt><dd>ご希望の<wbr>範囲を<wbr>先に<wbr>伺い、<wbr>優先順位を<wbr>決めて<wbr>進めます。</dd></div>
+<div class="rl"><dt>場所</dt><dd>広島を<wbr>拠点に、<wbr>場所に<wbr>よっては<wbr>現地へ<wbr>伺うことも<wbr>できます。<wbr>東京など<wbr>離れた<wbr>場所の<wbr>方とは、<wbr>オンラインで<wbr>進めています。</dd></div>
+<div class="rl"><dt>任せる<wbr>範囲</dt><dd>全部でも、<wbr>台本や<wbr>編集だけでも。<wbr>いずれ社内で<wbr>運用したい<wbr>場合は、<wbr>内製化に<wbr>向けた<wbr>サポートも<wbr>しています。</dd></div>
 </dl>
 </div>
 </section>
 
 <section class="wk sec" id="works"><div class="w">
-<h2 class="rv">これまでのお仕事</h2>
+<h2 class="rv">これまでの<wbr>お仕事</h2>
 <ul>
-<li class="rl"><h3>これからオープンする場所<span>広島</span></h3><p>発信の方向づくりから、つくり手へのインタビュー動画、音声配信まで。ご担当の方が続けていけるように、進め方の引き継ぎも。</p></li>
-<li class="rl"><h3>行政のInstagram<span>運用代行</span></h3><p>企画、台本、撮影、編集、投稿まで、全体を担当。</p></li>
-<li class="rl"><h3>会社で開くグループ講座<span>広島</span></h3><p>Instagramの発信を学ぶ講座の講師。毎回の内容づくりと、参加された方へのフィードバック。</p></li>
-<li class="rl"><h3>住宅会社の広報<span>継続</span></h3><p>チラシ、コラム、お客さまへの取材記事、ルームツアー動画、SNS広告など、SNSに限らず幅広く。</p></li>
-<li class="rl"><h3>離れた場所のアカウント<span>東京</span></h3><p>動画素材をご提供いただき、企画、台本、編集を担当。</p></li>
-<li class="rl"><h3>自分のアカウントでのPR<span>@ayaka___kurashi</span></h3><p>家電やインテリアなど、暮らしまわりの商品やサービスの紹介。企画から撮影、投稿まで。</p></li>
+<li class="rl"><h3>これから<wbr>オープンする<wbr>場所<span>広島</span></h3><p>発信の<wbr>方向づくりから、<wbr>つくり手への<wbr>インタビュー動画、<wbr>音声配信まで。<wbr>ご担当の<wbr>方が<wbr>続けていけるように、<wbr>進め方の<wbr>引き継ぎも。</p></li>
+<li class="rl"><h3>行政の<wbr>Instagram<span>運用代行</span></h3><p>企画、<wbr>台本、<wbr>撮影、<wbr>編集、<wbr>投稿まで、<wbr>全体を<wbr>担当。</p></li>
+<li class="rl"><h3>会社で<wbr>開く<wbr>グループ講座<span>広島</span></h3><p>Instagramの<wbr>発信を<wbr>学ぶ<wbr>講座の<wbr>講師。<wbr>毎回の<wbr>内容づくりと、<wbr>参加された<wbr>方への<wbr>フィードバック。</p></li>
+<li class="rl"><h3>住宅会社の<wbr>広報<span>継続</span></h3><p>チラシ、<wbr>コラム、<wbr>お客さまへの<wbr>取材記事、<wbr>ルームツアー動画、<wbr>SNS広告など、<wbr>SNSに<wbr>限らず<wbr>幅広く。</p></li>
+<li class="rl"><h3>離れた<wbr>場所の<wbr>アカウント<span>東京</span></h3><p>動画素材を<wbr>ご提供いただき、<wbr>企画、<wbr>台本、<wbr>編集を<wbr>担当。</p></li>
+<li class="rl"><h3>自分の<wbr>アカウントでの<wbr>PR<span>@ayaka___kurashi</span></h3><p>家電や<wbr>インテリアなど、<wbr>暮らしまわりの<wbr>商品や<wbr>サービスの<wbr>紹介。<wbr>企画から<wbr>撮影、<wbr>投稿まで。</p></li>
 </ul>
 </div></section>
 
@@ -224,39 +227,39 @@ a{color:#2a1f19}a:hover{color:#7a6350}
 <div>
 <p class="nm rv" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px">あやか<span style="font-size: 17px; letter-spacing: .06em">24/7 design</span></p>
 <div class="bd">
-<p class="rv">住宅会社で15年、設計やインテリアコーディネート、広報の仕事をしてきました。自分で中古マンションをリノベーションし、その過程と暮らしをInstagramで発信。2026年の春に独立しました。</p>
-<p class="rv">ご依頼をそのまま仕上げる前に、「何のために」「何に困っているか」を一緒に整理するところから始めています。</p>
+<p class="rv">住宅会社で<wbr>15年、<wbr>設計や<wbr>インテリアコーディネート、<wbr>広報の<wbr>仕事を<wbr>してきました。<wbr>自分で<wbr>中古マンションを<wbr>リノベーションし、<wbr>その<wbr>過程と<wbr>暮らしを<wbr>Instagramで<wbr>発信。<wbr>2026年の<wbr>春に<wbr>独立しました。</p>
+<p class="rv">ご依頼を<wbr>そのまま<wbr>仕上げる<wbr>前に、<wbr>「何のために」<wbr>「何に困っているか」を<wbr>一緒に<wbr>整理する<wbr>ところから<wbr>始めています。</p>
 </div>
 <dl class="ov">
-<div class="rl"><dt>拠点</dt><dd>広島市（遠方はオンラインで対応）</dd></div>
-<div class="rl"><dt>資格</dt><dd>二級建築士、インテリアコーディネーター</dd></div>
-<div class="rl"><dt>ご契約</dt><dd>お見積りやご契約は、本名と屋号でやりとりします。インボイス制度に登録済みです。</dd></div>
+<div class="rl"><dt>拠点</dt><dd>広島市<wbr>（遠方は<wbr>オンラインで<wbr>対応）</dd></div>
+<div class="rl"><dt>資格</dt><dd>二級建築士、<wbr>インテリアコーディネーター</dd></div>
+<div class="rl"><dt>ご契約</dt><dd>お見積りや<wbr>ご契約は、<wbr>本名と<wbr>屋号で<wbr>やりとりします。<wbr>インボイス制度に<wbr>登録済みです。</dd></div>
 <div class="rl"><dt>Instagram</dt><dd><a href="https://www.instagram.com/ayaka___kurashi/">@ayaka___kurashi</a></dd></div>
 </dl>
 </div>
 </div></section>
 
 <section class="fl sec"><div class="w">
-<h2 class="rv">ご相談から始まるまで</h2>
+<h2 class="rv">ご相談から<wbr>始まるまで</h2>
 <ol>
-<li class="rl"><h3>メッセージを送る</h3><p>LINEかInstagramのDMで、「仕事の相談」とお送りください。</p></li>
-<li class="rl"><h3>お話を伺う</h3><p>やりたいこと、困っていること、ご予算の目安など。オンラインのほか、場所によっては対面でも。</p></li>
-<li class="rl"><h3>ご提案とお見積り</h3><p>お任せいただく範囲と時期、金額をまとめてお出しします。</p></li>
-<li class="rl"><h3>スタート</h3><p>内容に納得いただけたら、時期を決めて進めていきます。</p></li>
+<li class="rl"><h3>メッセージを<wbr>送る</h3><p>LINEか<wbr>Instagramの<wbr>DMで、<wbr>「仕事の相談」と<wbr>お送りください。</p></li>
+<li class="rl"><h3>お話を<wbr>伺う</h3><p>やりたい<wbr>こと、<wbr>困っている<wbr>こと、<wbr>ご予算の<wbr>目安など。<wbr>オンラインの<wbr>ほか、<wbr>場所に<wbr>よっては<wbr>対面でも。</p></li>
+<li class="rl"><h3>ご提案と<wbr>お見積り</h3><p>お任せいただく<wbr>範囲と<wbr>時期、<wbr>金額を<wbr>まとめて<wbr>お出しします。</p></li>
+<li class="rl"><h3>スタート</h3><p>内容に<wbr>納得いただけたら、<wbr>時期を<wbr>決めて<wbr>進めていきます。</p></li>
 </ol>
 </div></section>
 
 <section class="end sec" id="talk">
 <div class="w">
-<h2 class="rv">まずは、今の状況を<br>聞かせてください。</h2>
-<p class="rv">始める前のご相談でも、今の発信の見直しでも。お話を伺って、できることをご提案します。</p>
-<a class="btn" href="https://lin.ee/7gasrkM" style="min-width: 260px">LINEで相談する<i></i></a>
-<a class="go" href="https://www.instagram.com/ayaka___kurashi/">InstagramのDMで相談する<i></i></a>
+<h2 class="rv">まずは、<wbr>今の<wbr>状況を<br>聞かせてください。</h2>
+<p class="rv">始める<wbr>前の<wbr>ご相談でも、<wbr>今の<wbr>発信の<wbr>見直しでも。<wbr>お話を<wbr>伺って、<wbr>できる<wbr>ことを<wbr>ご提案します。</p>
+<a class="btn" href="https://lin.ee/7gasrkM" style="min-width: 260px">LINEで<wbr>相談する<i></i></a>
+<a class="go" href="https://www.instagram.com/ayaka___kurashi/">Instagramの<wbr>DMで<wbr>相談する<i></i></a>
 <p style="font-size: 14px; margin-top: 32px">24/7 design｜2026</p>
 </div>
 </section>
 
-<div class="bar"><a class="btn" href="https://lin.ee/7gasrkM">LINEで相談する<i></i></a></div>
+<div class="bar"><a class="btn" href="https://lin.ee/7gasrkM">LINEで<wbr>相談する<i></i></a></div>
 </div>
 <script>
 (function(){

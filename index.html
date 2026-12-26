@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>24/7 design</title>
+<meta name="description" content="Instagramの運用、ブランディング、取材、動画、広報まで。広島を拠点に、お店や会社、地域の発信をお手伝いしています。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="24/7 design">
+<meta property="og:description" content="Instagramの運用、ブランディング、取材、動画、広報まで。広島を拠点に、お店や会社、地域の発信をお手伝いしています。">
+<meta property="og:url" content="https://ayaka1002.github.io/247design/">
+<meta property="og:image" content="https://ayaka1002.github.io/247design/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a0c06">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&display=swap">
+<style>
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:#fff}
+a{color:#2a1f19}a:hover{color:#7a6350}
+.pg{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-weight:400;font-size:16px;line-height:1.95;color:#23201e;background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.pg *{box-sizing:border-box;min-width:0}
+.pg h1,.pg h2,.pg h3,.pg p,.pg ul,.pg ol,.pg dl,.pg dd{margin:0;padding:0}
+.pg h1,.pg h2,.pg h3{font-weight:400;font-feature-settings:"palt";letter-spacing:.07em;line-height:1.6;word-break:auto-phrase;text-wrap:balance}
+.pg p,.pg li,.pg dd{word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+.pg img{display:block;width:100%;height:100%;object-fit:cover}
+.pg h2{font-size:clamp(25px,3.1vw,42px)}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(24px,5vw,64px)}
+.sec{padding-block:clamp(88px,11vw,168px)}
+.mk{background:linear-gradient(#d8c9b6,#d8c9b6) 0 94%/100% .2em no-repeat;transition:background-size 1.1s cubic-bezier(.65,0,.15,1) .35s;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:58px;padding:0 34px;background:#fff;color:#2a1f19;text-decoration:none;font-weight:500;letter-spacing:.06em;position:relative;overflow:hidden;isolation:isolate;transition:color .45s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:#7a6350;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.65,0,.15,1)}
+.btn:hover{color:#fff}.btn:hover::before{transform:scaleX(1);transform-origin:left}
+.btn i,.go i{display:block;width:26px;height:1px;background:currentColor;position:relative;transition:width .4s}
+.btn i::after,.go i::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid;border-right:1px solid;transform:rotate(45deg)}
+.btn:hover i,.go:hover i{width:38px}
+.go{display:inline-flex;align-items:center;gap:14px;min-height:48px;text-decoration:none;font-weight:400;border-bottom:1px solid currentColor}
+.pg a:focus-visible{outline:3px solid #a58a70;outline-offset:3px}
+
+.hero{position:relative;height:clamp(740px,208vw,900px);overflow:hidden;background:#1a0c06;color:#fff}
+.hero .im{position:absolute;inset:0 0 29% 0;transform-origin:50% 60%;animation:slow 7s cubic-bezier(.2,.6,.2,1) both}
+.hero .im img{object-position:50% 100%}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(#1a0c06b3 0,#1a0c0666 30%,#1a0c0600 40%,#1a0c0600 50%,#1a0c06 70%)}
+.hero .dk{position:absolute;inset:0;background:#0d0502;opacity:0;animation:lamp 3s ease-out both}
+.hero .tx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px 24px 30px}
+.hero h1{flex:1;font-size:clamp(33px,9.4vw,44px);line-height:1.5;margin-top:30px}
+.ln{display:block;overflow:hidden}.ln>span{display:inline-block;animation:up 1.2s cubic-bezier(.16,.9,.2,1) both}
+.ln:nth-child(1)>span{animation-delay:.9s}.ln:nth-child(2)>span{animation-delay:1.08s}
+.hero .fd{animation:fd 1.4s ease 1.7s both}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:400;letter-spacing:.06em}
+.nav ul{display:none;list-style:none}
+.nav a{color:#fff;text-decoration:none}
+@keyframes slow{from{transform:scale(1.12)}to{transform:none}}
+@keyframes lamp{0%{opacity:.93}18%{opacity:.9}24%{opacity:.55}30%{opacity:.72}100%{opacity:0}}
+@keyframes up{from{transform:translateY(112%)}to{transform:none}}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+
+.lead{display:grid;gap:44px}
+.ph{overflow:hidden;position:relative}
+.ph .in{height:100%;overflow:hidden;transition:clip-path 1.35s cubic-bezier(.7,0,.15,1)}
+.ph img{transition:transform 1.9s cubic-bezier(.2,.6,.2,1)}
+.pg .st{position:relative;display:grid;gap:52px;margin-top:clamp(52px,6vw,88px);padding-left:34px;list-style:none}
+.st::before{content:"";position:absolute;left:5px;top:12px;bottom:0;width:1px;background:#2b1710;transform-origin:top;transition:transform 2s cubic-bezier(.5,0,.2,1)}
+.st li{position:relative}
+.st li::before{content:"";position:absolute;left:-34px;top:11px;width:11px;height:11px;background:#2a1f19;transition:transform .6s cubic-bezier(.2,1.6,.4,1) var(--d,.3s)}
+.st h3{font-size:21px;margin-bottom:10px}
+
+.sv .gr{display:grid;gap:0 clamp(48px,7vw,104px)}
+.sv .it{padding:30px 0 40px}
+.sv h3{font-size:21px;font-weight:500;margin-bottom:10px}
+.sv .tg{margin-top:14px;font-size:14px;line-height:1.8;color:#625b55}
+.sv .hd{margin-bottom:clamp(44px,5vw,72px)}
+
+.fit{position:relative;color:#fff;background:#1c1a17;overflow:hidden}
+.fit .bg{position:absolute;inset:-12% 0}
+.fit .bg::after{content:"";position:absolute;inset:0;background:#1a110cb8}
+.fit .w{position:relative;display:grid;gap:52px}
+.fit dl>div{padding:26px 0;position:relative}
+.fit dt{font-size:20px;font-weight:500;color:#e4d6c5;margin-bottom:6px}
+.rl{position:relative}.rl::before{content:"";position:absolute;left:0;top:0;width:100%;height:1px;background:currentColor;opacity:.45;transform-origin:left;transition:transform 1.2s cubic-bezier(.65,0,.15,1)}
+
+.wk ul{list-style:none;margin-top:clamp(40px,5vw,72px)}
+.wk li{padding:28px 0;display:grid;gap:8px;transition:padding .5s,background .5s}
+.wk h3{font-size:20px}
+.wk span{display:block;font-size:14px;letter-spacing:.04em;color:#625b55}
+
+.me{background:#f3f4f2}
+.me .w{display:grid;gap:44px}
+.me .ph{aspect-ratio:4/5}
+.me .nm{font-size:clamp(30px,3.4vw,44px);font-weight:400;letter-spacing:.1em;line-height:1.4}
+.me .cp{font-size:15px;font-weight:400;margin-top:8px}
+.me .bd{display:grid;gap:18px;margin-top:28px}
+.me .ov{margin-top:36px}
+.me .ov>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 0;font-size:15px;line-height:1.8}
+.me dt{font-weight:500}
+
+.fl ol{list-style:none;display:grid;gap:34px;margin-top:clamp(40px,5vw,64px)}
+.fl li{padding-top:20px}
+.fl h3{font-size:19px;margin-bottom:6px}
+
+.end{background:#2a1f19;color:#fff}
+.end .w{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.end .go{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+.bar.on{transform:none;visibility:visible}
+.bar .btn{background:#2a1f19;color:#fff;flex:1;min-height:60px;padding-bottom:env(safe-area-inset-bottom,0px)}
+
+.mo .rv{opacity:0;transform:translateY(30px)}.mo .rv.on{opacity:1;transform:none;transition:opacity 1s ease var(--d,0s),transform 1.1s cubic-bezier(.16,.9,.2,1) var(--d,0s)}
+.mo .mk{background-size:0 .2em}.mo .mk.on{background-size:100% .2em}
+.mo .ph .in{clip-path:inset(0 0 100% 0)}.mo .ph.on .in{clip-path:inset(0)}
+.mo .ph img{transform:scale(1.22)}.mo .ph.on img{transform:none}
+.mo .rl::before{transform:scaleX(0)}.mo .rl.on::before{transform:none}
+.mo .st::before{transform:scale(var(--sx,1),var(--sy,0))}.mo .st.on::before{transform:none}
+.mo .st li::before{transform:scale(0)}.mo .st.on li::before{transform:none}
+
+@media(min-width:860px){
+.hero{height:clamp(640px,58vw,880px)}
+.hero .im{inset:0;width:120%;right:auto}
+.hero .im img{object-position:50% 63%}
+.hero .sh{background:linear-gradient(90deg,#1a0c06e6 0,#1a0c0699 34%,#1a0c0600 62%),linear-gradient(#1a0c0699,#1a0c0600 22%)}
+.hero .tx{padding:34px clamp(32px,5vw,72px) clamp(44px,5vw,76px)}
+.hero h1{flex:none;font-size:clamp(40px,4vw,60px);margin:auto 0 30px}
+.hero .lo{max-width:31em}
+.nav{font-size:15px}.nav ul{display:flex;gap:38px}
+.nav li a{padding:12px 0;background:linear-gradient(#fff,#fff) 0 80%/0 1px no-repeat;transition:background-size .4s}.nav li a:hover{color:#fff;background-size:100% 1px}
+.lead{grid-template-columns:1.05fr 1fr;gap:clamp(48px,7vw,112px);align-items:end}
+.pg .st{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,64px);padding:42px 0 0;margin-top:clamp(64px,6vw,96px)}
+.st::before{left:0;right:0;top:5px;bottom:auto;width:auto;height:1px;transform-origin:left}
+.mo .st{--sx:0;--sy:1}
+.st li::before{left:0;top:-42px}
+.st h3{font-size:23px}
+.sv .gr{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sv .it{padding:36px 0 56px}
+.sv h3{font-size:24px}
+.fit h2{font-size:clamp(25px,2.7vw,36px)}
+.fit .w{grid-template-columns:1fr 1.1fr;gap:clamp(48px,8vw,128px)}
+.wk li{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;padding:32px 0}
+.wk li:hover{padding-left:18px}
+.me .w{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(48px,8vw,128px);align-items:center}
+.fl ol{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(22px,3vw,40px)}
+.end .w{align-items:center;text-align:center}
+.bar{display:none}
+}
+@media(prefers-reduced-motion:reduce){.pg *,.pg *::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pg">
+
+<header class="hero">
+<div class="im"><img src="img/hero.jpg" alt="灯りのともる木の部屋で、横を向いて笑うあやか"></div>
+<div class="sh"></div>
+<div class="dk"></div>
+<div class="tx">
+<div>
+<nav class="nav fd"><span style="font-size: 17px">24/7 design</span><ul><li><a href="#can">ご依頼いただけること</a></li><li><a href="#works">これまでのお仕事</a></li><li><a href="#me">プロフィール</a></li><li><a href="#talk">相談する</a></li></ul></nav>
+</div>
+<h1><span class="ln"><span>どう届けるかを、</span></span><span class="ln"><span>一緒に考えて、つくる。</span></span></h1>
+<div class="lo fd">
+<p>Instagramの運用、ブランディング、取材、動画、広報まで。広島を拠点に、お店や会社、地域の発信をお手伝いしています。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center; margin-top: 22px"><a class="btn" href="https://lin.ee/7gasrkM">LINEで相談する<i></i></a><a class="go" href="https://www.instagram.com/ayaka___kurashi/" style="color: #ffffff">InstagramのDMで<i></i></a></div>
+</div>
+</div>
+</header>
+
+<section class="sec"><div class="w">
+<div class="lead">
+<h2 class="rv"><span class="mk">どの段階からでも</span>、<br>ご相談いただけます。</h2>
+<p class="rv" style="--d: .15s">立ち上げ前の土台づくりも、すでに運用しているアカウントの見直しもお手伝いします。今どの段階にいるかを伺って、そこから一緒に考えます。</p>
+</div>
+<ol class="st" data-w="1">
+<li style="--d: .5s"><h3>これから始める</h3><p>だれに、何を、どのように届けるか。<span style="white-space: nowrap">方向性を整理して、</span>発信の土台をつくります。</p></li>
+<li style="--d: 1s"><h3>もう続けている</h3><p>伸び悩んでいる、忙しくて手が回らない、担当者がひとりで抱えている。今の発信を拝見して、続けることと変えることを整理します。</p></li>
+<li style="--d: 1.5s"><h3>イベントや節目に</h3><p>イベント、オープン、リニューアル、新しい商品の発表。必要な時期だけのご依頼もお受けしています。</p></li>
+</ol>
+</div></section>
+
+<section class="sv sec" id="can"><div class="w">
+<div class="hd"><h2 class="rv">ご依頼いただけること</h2></div>
+<div class="gr">
+<article class="it rl"><h3>ブランディングと立ち上げ</h3><p>コンセプトを決めるところから、アカウントの設計、見せ方のルールづくりまで担当します。</p><p class="tg">コンセプトの整理／アカウント設計／世界観づくり</p></article>
+<article class="it rl"><h3>Instagramの運用代行</h3><p>全体をお預かりすることも、一部だけ担当することもできます。</p><p class="tg">企画／台本／撮影／編集／投稿／数字の振り返り</p></article>
+<article class="it rl"><h3>動画の企画・台本・編集</h3><p>動画素材をご提供いただき、企画、台本、編集を担当します。必要なカットは事前にお伝えするので、離れた場所でも進められます。</p><p class="tg">リール動画／ルームツアー動画／インタビュー動画</p></article>
+<article class="it rl"><h3>取材・記事・チラシの制作</h3><p>お客さまやつくり手への取材から、記事、動画、チラシの制作までまとめて担当します。</p><p class="tg">インタビュー記事／コラム／チラシ／YouTube動画</p></article>
+<article class="it rl"><h3>PRとインフルエンサーの取りまとめ</h3><p>自分のアカウントと相性のいい場所や商品は、実際に体験して紹介します。ほかの発信者への依頼から投稿までの取りまとめも、ご相談ください。</p><p class="tg">体験・紹介投稿／発信者への依頼／進行の取りまとめ</p></article>
+<article class="it rl"><h3>講座と個別サポート</h3><p>自分たちで発信を続けたい会社やグループ、個人の方へ。考え方から実践まで一緒に進めます。</p><p class="tg">グループ講座／台本や編集の見直し</p></article>
+</div>
+</div></section>
+
+<section class="fit sec">
+<div class="bg" data-px="1"><img loading="lazy" src="img/plant.jpg" alt=""></div>
+<div class="w">
+<div><h2 class="rv">ご予算と状況に合わせて、<br>ご提案します。</h2><p class="rv" style="--d: .15s; margin-top: 22px">決まったプランはありません。まずお話を伺い、今の状況に合う進め方を組み立てます。</p></div>
+<dl>
+<div class="rl"><dt>ご予算</dt><dd>ご希望の範囲を先に伺い、優先順位を決めて進めます。</dd></div>
+<div class="rl"><dt>場所</dt><dd>広島を拠点に、場所によっては現地へ伺うこともできます。東京など離れた場所の方とは、オンラインで進めています。</dd></div>
+<div class="rl"><dt>任せる範囲</dt><dd>全部でも、台本や編集だけでも。いずれ社内で運用したい場合は、内製化に向けたサポートもしています。</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="wk sec" id="works"><div class="w">
+<h2 class="rv">これまでのお仕事</h2>
+<ul>
+<li class="rl"><h3>これからオープンする場所<span>広島</span></h3><p>発信の方向づくりから、つくり手へのインタビュー動画、音声配信まで。ご担当の方が続けていけるように、進め方の引き継ぎも。</p></li>
+<li class="rl"><h3>行政のInstagram<span>運用代行</span></h3><p>企画、台本、撮影、編集、投稿まで、全体を担当。</p></li>
+<li class="rl"><h3>会社で開くグループ講座<span>広島</span></h3><p>Instagramの発信を学ぶ講座の講師。毎回の内容づくりと、参加された方へのフィードバック。</p></li>
+<li class="rl"><h3>住宅会社の広報<span>継続</span></h3><p>チラシ、コラム、お客さまへの取材記事、ルームツアー動画、SNS広告など、SNSに限らず幅広く。</p></li>
+<li class="rl"><h3>離れた場所のアカウント<span>東京</span></h3><p>動画素材をご提供いただき、企画、台本、編集を担当。</p></li>
+<li class="rl"><h3>自分のアカウントでのPR<span>@ayaka___kurashi</span></h3><p>家電やインテリアなど、暮らしまわりの商品やサービスの紹介。企画から撮影、投稿まで。</p></li>
+</ul>
+</div></section>
+
+<section class="me sec" id="me"><div class="w">
+<div class="ph"><div class="in"><img src="img/profile.jpg" alt="クリーム色のスーツで笑うあやか" loading="lazy"></div></div>
+<div>
+<p class="nm rv" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px">あやか<span style="font-size: 17px; letter-spacing: .06em">24/7 design</span></p>
+<div class="bd">
+<p class="rv">住宅会社で15年、設計やインテリアコーディネート、広報の仕事をしてきました。自分で中古マンションをリノベーションし、その過程と暮らしをInstagramで発信。2026年の春に独立しました。</p>
+<p class="rv">ご依頼をそのまま仕上げる前に、「何のために」「何に困っているか」を一緒に整理するところから始めています。</p>
+</div>
+<dl class="ov">
+<div class="rl"><dt>拠点</dt><dd>広島市（遠方はオンラインで対応）</dd></div>
+<div class="rl"><dt>資格</dt><dd>二級建築士、インテリアコーディネーター</dd></div>
+<div class="rl"><dt>ご契約</dt><dd>お見積りやご契約は、本名と屋号でやりとりします。インボイス制度に登録済みです。</dd></div>
+<div class="rl"><dt>Instagram</dt><dd><a href="https://www.instagram.com/ayaka___kurashi/">@ayaka___kurashi</a></dd></div>
+</dl>
+</div>
+</div></section>
+
+<section class="fl sec"><div class="w">
+<h2 class="rv">ご相談から始まるまで</h2>
+<ol>
+<li class="rl"><h3>メッセージを送る</h3><p>LINEかInstagramのDMで、「仕事の相談」とお送りください。</p></li>
+<li class="rl"><h3>お話を伺う</h3><p>やりたいこと、困っていること、ご予算の目安など。オンラインのほか、場所によっては対面でも。</p></li>
+<li class="rl"><h3>ご提案とお見積り</h3><p>お任せいただく範囲と時期、金額をまとめてお出しします。</p></li>
+<li class="rl"><h3>スタート</h3><p>内容に納得いただけたら、時期を決めて進めていきます。</p></li>
+</ol>
+</div></section>
+
+<section class="end sec" id="talk">
+<div class="w">
+<h2 class="rv">まずは、今の状況を<br>聞かせてください。</h2>
+<p class="rv">始める前のご相談でも、今の発信の見直しでも。お話を伺って、できることをご提案します。</p>
+<a class="btn" href="https://lin.ee/7gasrkM" style="min-width: 260px">LINEで相談する<i></i></a>
+<a class="go" href="https://www.instagram.com/ayaka___kurashi/">InstagramのDMで相談する<i></i></a>
+<p style="font-size: 14px; margin-top: 32px">24/7 design｜2026</p>
+</div>
+</section>
+
+<div class="bar"><a class="btn" href="https://lin.ee/7gasrkM">LINEで相談する<i></i></a></div>
+</div>
+<script>
+(function(){
+const root = document.querySelector('.pg');
+if (!root || matchMedia('(prefers-reduced-motion: reduce)').matches || innerHeight > 2000 || !('IntersectionObserver' in window)) return;
+const q = (s) => [...root.querySelectorAll(s)];
+root.classList.add('mo');
+this.io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('on'); this.io.unobserve(e.target); } }, { rootMargin: '0px 0px -12% 0px' });
+q('.rv,.mk,.ph,.rl,.st').forEach((el) => this.io.observe(el));
+const bgs = q('[data-px]'), bar = root.querySelector('.bar'), hero = root.querySelector('.hero'), end = root.querySelector('.end');
+let wait = 0;
+const run = () => {
+wait = 0;
+const H = innerHeight;
+bgs.forEach((b) => { const r = b.parentElement.getBoundingClientRect(); if (r.bottom > 0 && r.top < H && H < 2000) b.style.transform = 'translateY(' + ((r.top + r.height / 2 - H / 2) / (H + r.height) * -20).toFixed(2) + '%)'; });
+bar.classList.toggle('on', hero.getBoundingClientRect().bottom < 0 && end.getBoundingClientRect().top > H * .8);
+};
+this.sc = () => { if (!wait) wait = requestAnimationFrame(run); };
+document.addEventListener('scroll', this.sc, { passive: true, capture: true });
+addEventListener('resize', this.sc);
+if (innerHeight < 2000) run();
+}).call({});
+</script>
+</body>
+</html>
